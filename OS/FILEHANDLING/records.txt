@@ -1,0 +1,12 @@
+Name     : Sanjay
+Last Name: Sheela
+Address  : sanjaysheela8290@gmail.com
+DOB      : 10-07-1997
+Gender   : Male
+------------------------------
+Name     : Sonu
+Last Name: Kumari
+Address  : sonukumari123@gmail.com
+DOB      : 10-02-1994
+Gender   : Female
+------------------------------
